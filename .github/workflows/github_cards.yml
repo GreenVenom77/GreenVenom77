@@ -13,7 +13,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Generate stats card (dark mode)
         uses: stats-organization/github-readme-stats-action@v2
@@ -21,7 +21,7 @@ jobs:
           card: stats
           options: username=GreenVenom77&theme=gotham&show_icons=true&count_private=true&show=prs_merged
           path: profile/stats-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Generate stats card (light mode)
         uses: stats-organization/github-readme-stats-action@v2
@@ -29,7 +29,7 @@ jobs:
           card: stats
           options: username=GreenVenom77&theme=catppuccin_latte&show_icons=true&count_private=true&show=prs_merged
           path: profile/stats-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Generate top languages card (dark mode)
         uses: stats-organization/github-readme-stats-action@v2
@@ -37,7 +37,7 @@ jobs:
           card: top-langs
           options: username=GreenVenom77&layout=donut&theme=gotham&size_weight=0.5&count_weight=0.5&count_private=true
           path: profile/top-langs-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Generate top languages card (light mode)
         uses: stats-organization/github-readme-stats-action@v2
@@ -45,7 +45,7 @@ jobs:
           card: top-langs
           options: username=GreenVenom77&layout=donut&theme=catppuccin_latte&size_weight=0.5&count_weight=0.5&count_private=true
           path: profile/top-langs-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Commit cards
         run: |
